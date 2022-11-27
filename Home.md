@@ -5,3 +5,6 @@ Develop Tyres with spike mode, the aim to drive on ice (or frozen seas) in Canad
 As security technology there will be front-sensors which know/show (pre-calculate) how thick the ice is. [Pontaining mode in case of emergency with GPS signal] or gets out of the water. Self-rescue system if falling into water.
 
 Or a unsinkable GMC Sierra AT4 or airfilled compression-tanks makes te GMC Sierra unsinkable.
+
+
+Another modification is  a 'GMC Sierra' for any weather condition (tornados, floods, storms,..).
