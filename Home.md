@@ -7,4 +7,4 @@ As security technology there will be front-sensors which know/show (pre-calculat
 Or a unsinkable GMC Sierra AT4 or airfilled compression-tanks makes te GMC Sierra unsinkable.
 
 
-Another modification is  a 'GMC Sierra' for any weather condition (tornados, floods, storms,..).
+Another modification is  a 'GMC Sierra' for any weather condition (tornados, floods, storms, fires..). Enter natual catastophy regions .. do rescue work.
