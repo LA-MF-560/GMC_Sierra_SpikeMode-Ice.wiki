@@ -8,3 +8,6 @@ Or a unsinkable GMC Sierra AT4 or airfilled compression-tanks makes te GMC Sierr
 
 
 Another modification is  a 'GMC Sierra' for any weather condition (tornados, floods, storms, fires..). Enter natual catastophy regions .. do rescue work.
+
+
+Further modifications on demand, of course with payment.
